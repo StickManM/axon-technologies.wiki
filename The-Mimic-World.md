@@ -1,5 +1,5 @@
 # The Mimic World
 The Mimic World is a dimension that mimics the Overworld. It looks very similar to the Overworld, but is made of fakestone and fakeslate. You can access this dimension by creating a nether-portal-like frame out of mimicarium portal frames. After constructing the portal, you have to light it with mimicarium n' steel. In the dimension 3 ores will spawn. They are mimicarium ore, fakestone gold ore, and fake stone iron ore. This can provide an easy way to gain lots of iron, gold, and mimicarium. No custom mobs spawn in this dimension. Instead, the Mimic World has Overworld mobs spawning in it. This also means passive mobs like cows, sheep, chickens, etc. will spawn in abundance.
 
-# Picture of the Portal
+# Picture of the Mimic World Portal
 ![Mimic World Portal](https://cdn.modrinth.com/data/qdnusJWF/images/c2ec602547b603cc8080e51137c837361e0470cd.png)
