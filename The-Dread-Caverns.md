@@ -1,2 +1,5 @@
 # The Dread Caverns
 The Dread Caverns is a cave dimension filled with many ores. It has lots of valuable resources like void coal, diamonds, netherite, and thunderanium. But with these resources comes a ton of mobs. One of these mobs is the Illusioner which can be very deadly. With the Illusioner there are Piglin Brutes, Cave Spiders, Enderman, and the Lost Miner. The Lost Miner is a custom mob that spawns in the Dread Caverns. To get to the Dread Caverns you must find voidstone at the bottom of the Mimic World at bedrock level. Then you must contract a 2 by 2 portal, similar to the twilight forest portal. Then you need to light the portal with a Dread Igniter and you will successfully create a portal to the Dread Caverns.
+
+# Picture of the Dread Caverns Portal
+![The Dread Caverns Portal](https://cdn.modrinth.com/data/qdnusJWF/images/6c2882481bfe1ab2591e7c756b9b3967cff0afe0.png)
