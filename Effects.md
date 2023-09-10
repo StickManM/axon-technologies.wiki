@@ -1,10 +1,10 @@
-### There are 5 different effects. There is Corrupted Glitchster, Glitchster, the Anti Effects (Anti Glitchster and Anti Corrupted Glitchster), and Thunder Poisoning.
+There are 5 different effects. There is Corrupted Glitchster, Glitchster, the Anti Effects (Anti Glitchster and Anti Corrupted Glitchster), and Thunder Poisoning.
 
-Glitchster - An effect that gives permeant saturation, while also doubling your speed, strength, jump height, swim speed, and resistance (Only given with Glitchster 2 or above). The boosts increases with the level. Can be obtained by wearing Tunderanium armor. Glitchster 2 can be obtained by wearing Red Tunderanium Armor. Glitchster 3 can be obtained by wearing Dark Tunderanium armor. Glitchster 5 can be obtained by wearing Axon Alloy (G) armor. Glitchster 4 can be obtained by wearing Axon Alloy (A) armor.
+# Glitchster - An effect that gives permeant saturation, while also doubling your speed, strength, jump height, swim speed, and resistance (Only given with Glitchster 2 or above). The boosts increases with the level. Can be obtained by wearing Tunderanium armor. Glitchster 2 can be obtained by wearing Red Tunderanium Armor. Glitchster 3 can be obtained by wearing Dark Tunderanium armor. Glitchster 5 can be obtained by wearing Axon Alloy (G) armor. Glitchster 4 can be obtained by wearing Axon Alloy (A) armor.
 
-Corrupted Glitchster - An effect that is weaker than Glitchster, but it has the same effects as Glitchster. It is capable of of canceling and killing someone else who has Glitchster. Corrupted Glitchster 3 can be obtained by wearing Corruptinite armor. Corrupted Glitchster 5 can be obtained by wearing Axon Alloy (C) armor. Corrupted Glitchster 4 can be obtained by wearing Axon Alloy (A) armor.
+# Corrupted Glitchster - An effect that is weaker than Glitchster, but it has the same effects as Glitchster. It is capable of of canceling and killing someone else who has Glitchster. Corrupted Glitchster 3 can be obtained by wearing Corruptinite armor. Corrupted Glitchster 5 can be obtained by wearing Axon Alloy (C) armor. Corrupted Glitchster 4 can be obtained by wearing Axon Alloy (A) armor.
 
 
-The Anti Effects (Anti Glitchster and Anti Corrupted Glitchster) - There are 2 different Anti Effects. The first is Anti Glitchster. Anti Glitchster nullifies the effects of regular Glitchster, while also giving you a wither-like effect. It can be given when a Dark Essence Zombie attacks you. The second effect is Anti Corrupted Glitchster.
+# The Anti Effects (Anti Glitchster and Anti Corrupted Glitchster) - There are 2 different Anti Effects. The first is Anti Glitchster. Anti Glitchster nullifies the effects of regular Glitchster, while also giving you a wither-like effect. It can be given when a Dark Essence Zombie attacks you. The second effect is Anti Corrupted Glitchster.
  
-Thunder Poisoning - An effect given when in contact with liquid thunder, a liquid found in the thunder lands.
+# Thunder Poisoning - An effect given when in contact with liquid thunder, a liquid found in the thunder lands.
