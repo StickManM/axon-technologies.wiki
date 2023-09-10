@@ -1,2 +1,0 @@
-Glitchster - An effect that gives permeant saturation, while also doubling your speed, strength, jump height, swim speed, and resistance (Only given with Glitchster 2 or above). The boosts increases with the level. Can be obtained by wearing Tunderanium armor. Glitchster 2 can be obtained by wearing Red Tunderanium Armor. Glitchster 3 can be obtained by wearing Dark Tunderanium armor. Glitchster 5 can be obtained by wearing Axon Alloy (G) armor. Glitchster 4 can be obtained by wearing Axon Alloy (A) armor.
-uid thunder, a liquid found in the thunder lands.
