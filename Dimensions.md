@@ -14,5 +14,8 @@ The Dread Caverns is a cave dimension filled with many ores. It has lots of valu
 
 # The Corruptionlands
 Legend says this dimension is a future, corrupted version of the Thunderlands. Instead of the Red Essence Zombie it spawns the Dark Essence Zombie which are more deadly. This can be an extremely dangerous dimension. In the Corruptionlands corruptinite ore spawns and it can be hard to find a lot of it. To get to the Corruptionlands you must find corruption blocks. Then you can use those blocks to create the corruption portal frame and the corruption gateway. The portal is just like the Thunderlands Portal, but made of corruption portal frames and lit with the corruption gateway.
+![area_render_3_](https://github.com/StickManM/axontechnologies/assets/128863725/a0fc77c0-19d3-481f-8f7d-91b0b78dc641)
 
+# The Thunderlands
+The Thunderlands can be a very dangerous dimension. It is filled with thunderanium ore, but Red Essence Zombies roam this dimension. Liquid Thunder also generates in this dimension which can be both life saving and deadly. Another thing to note is that thunderanium is more abundant in this dimension and it drops refined thunderanium instead of the raw version. To go to the Thunderlands you must make a nether-portal-frame out of thunderanium portal frames. Then you must light the portal with a thunderanium key.
 ![image](https://github.com/StickManM/axontechnologies/assets/128863725/366ed106-645e-4ac6-9af5-eeeae849fde8)
