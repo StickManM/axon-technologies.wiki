@@ -1,6 +1,11 @@
 # The Dimensions
 Axon T.e.c.h.n.o.l.o.g.i.e.s. has 4 dimensions. They are the [Mimic World](https://github.com/StickManM/axontechnologies/wiki/The-Mimic-World), [Dread Caverns](https://github.com/StickManM/axontechnologies/wiki/The-Dread-Caverns), [Thunderlands](https://github.com/StickManM/axontechnologies/wiki/The-Thunderlands), and [Corruptionlands](https://github.com/StickManM/axontechnologies/wiki/The-Corruptionlands). Each one has its own properties that are important to know
 
+# The Mimic World
+The Mimic World is a dimension that mimics the Overworld. It looks very similar to the Overworld, but is made of fakestone and fakeslate. You can access this dimension by creating a nether-portal-like frame out of mimicarium portal frames. After constructing the portal, you have to light it with mimicarium n' steel. In the dimension 3 ores will spawn. They are mimicarium ore, fakestone gold ore, and fake stone iron ore. This can provide an easy way to gain lots of iron, gold, and mimicarium. No custom mobs spawn in this dimension. Instead, the Mimic World has Overworld mobs spawning in it. This also means passive mobs like cows, sheep, chickens, etc. will spawn in abundance.
+![area_render_2_](https://github.com/StickManM/axontechnologies/assets/128863725/fb904440-2013-42eb-8d79-57194558840c)
+
+
 # The Dread Caverns
 The Dread Caverns is a cave dimension filled with many ores. It has lots of valuable resources like void coal, diamonds, netherite, and thunderanium. But with these resources comes a ton of mobs. One of these mobs is the Illusioner which can be very deadly. With the Illusioner there are Piglin Brutes, Cave Spiders, Enderman, and the Lost Miner. The Lost Miner is a custom mob that spawns in the Dread Caverns. To get to the Dread Caverns you must find voidstone at the bottom of the Mimic World at bedrock level. Then you must contract a 2 by 2 portal, similar to the twilight forest portal. Then you need to light the portal with a Dread Igniter and you will successfully create a portal to the Dread Caverns.
 ![area_render_1_](https://github.com/StickManM/axontechnologies/assets/128863725/fca221ea-dd48-4216-b748-0b35b31e8000)
