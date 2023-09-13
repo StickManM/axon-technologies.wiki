@@ -1,5 +1,5 @@
 # The Armors
-Axon T.e.c.h.n.o.l.o.g.i.e.s. has 7 armor types. Below you may find information related to those armor types.
+Axon T.e.c.h.n.o.l.o.g.i.e.s. has 7 armor types. Below you may find information related to those armor types. All armors come with resistance.
 
 # Thunderanium
 Thunderanium armor is created using thunderanium ingots and it is stronger than netherite. Thunderanium armor also gives you the Glitchster effect when you wear a full set and Glitchster allows you to run away from Red Essence Zombies.
@@ -8,10 +8,10 @@ Thunderanium armor is created using thunderanium ingots and it is stronger than 
 Red Thunderanium armor is a stronger version of thunderanium armor. It is crafted with thunderanium armor and red thunderanium ingots. When a full set is worn, you will get the Glitchster II effect.
 
 # Dark Thunderanium
-WIP
+Dark Thunderanium armor is even stronger than red thunderanium armor. It gives the Glitchster III effect when a full set is worn, so if you have Antiglitchster you can get Neutralized Glitchster. It is made with dark thunderanium ingots and red thunderanium armor. You can choose this armor or you can choose corruptinite armor for the Corrupted Glitchster effect. This armor is also immune to Anti Corrupted Glitchster. Dark Thunderanium swords only work with dark thunderanium armor.
 
 # Corruptinite 
-WIP
+Corruptinite Armor is an armor you can choose instead of dark thunderanium armor. Instead of Glitchster III it gives Corrupted Glitchster III which is immune to the Antiglitchster effect. Something to note is that speed wise this armor is slower and the stats are weaker than dark thunderanium. Corruptinite swords only work with corruptinite armor.
 
 # Axon Alloy Armors
 WIP
