@@ -5,4 +5,4 @@ The Lost Miners are hostile mobs that spawn in the Dread Caverns. Legends say th
 The Red Essence Zombies are hostile mobs that roam the Thunderlands. They are extremely fast, deadly, and also pretty stupid. This means if you have thunderanium armor or above you can outrun them and live to see another day. Red thunderanium armor or above is recommended before you start attacking hoards of Red Essence Zombies. On death, these mobs drop Red Essence which is a key ingredient in crafting red thunderanium ingots.
 
 # Dark Essence Zombie
-WIP
+Dark Essence Zombies are a corrupted and more deadly version of the Red Essence Zombie. These mobs roam the Corruptionlands and give you the Antiglitchster effect.
