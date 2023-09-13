@@ -11,5 +11,5 @@ There are 2 different Anti Effects. The first is Anti Glitchster. Anti Glitchste
 # Thunder Poisoning
 An effect given when in contact with liquid thunder, a liquid found in the thunder lands.
 
-#GX (GltichX)
-To get this effect you must craft a bucket of GlitchX Formula.
+# GX (GltichX)
+To get this effect you must craft a bucket of GlitchX Formula. What the effect does is boost your speed, jump, strength, and other stats. It can be considered a speed drug.
