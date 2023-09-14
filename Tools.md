@@ -8,13 +8,13 @@ Thunderanium Tools are better than netherite. They are made using thunderanium i
 Red Thunderanium Tools are a stronger version of thunderanium tools. They are crafted using red thunderanium ingots.
 
 # Anti Glitch Sword
-This sword is made by combining dark essence and a red thunderanium sword. It gives Antiglitchster or Anti Corrupted Glitchster when it hits a player (depending on if the player is a Glitchster or Corrupted Glitchster). This sword is required to craft dark thunderanium and corruptinite swords.
+This sword is made by combining dark essence and a red thunderanium sword. It gives Antiglitchster or Anti Corrupted Glitchster when it hits a player or mob (depending on if the player is a Glitchster or Corrupted Glitchster determines which anti effect). This sword is required to craft dark thunderanium and corruptinite swords.
 
 # Dark Thunderanium
-WIP
+Dark Thunderanium tools are an even better version of red thunderanium tools. When paired up with dark thunderanium armor the sword gives players and mobs Anti Corrupted Glitchster. This sword is made of an antiglitch sword and dark thunderanium ingots, while the other tools are made of dark thunderanium ingots and red thunderanium tools. Note, If you don't have Glitchster III or above then the sword will not give entities Anti Corrupted Glitchster and may give the user Anti Corrupted Glitchster.
 
 # Corruptinite
-WIP
+Corruptinite tools are another option when upgrading from red thunderanium tools. When paired up with corruptinite armor they give entities the Antiglitchtser effect when hit. The swords are made of the Antiglitch sword and corruptinite, while the other tools are made of corruptinite and red thunderanium tools. Note, If you don't have Corrupted Glitchster III or above then the sword will not work and may give the user Antiglitchster.
 
 # Axon Alloy Tool Types
 WIP
