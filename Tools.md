@@ -17,7 +17,7 @@ Dark Thunderanium tools are an even better version of red thunderanium tools. Wh
 Corruptinite tools are another option when upgrading from red thunderanium tools. When paired up with corruptinite armor they give entities the Antiglitchtser effect when hit. The swords are made of the Antiglitch sword and corruptinite, while the other tools are made of corruptinite and red thunderanium tools. Note, If you don't have Corrupted Glitchster III or above then the sword will not work and may give the user Antiglitchster.
 
 # Axon Alloy Tool Types
-WIP
+Axon Alloy Type A tools are made with dark thunderanium tools, corruptinite tools, and axon alloy. The sword gives both Antiglitchster and Anti Corrupted Glitchster to entities. Note, the Type A sword only works with Type A armor.
 
 # Ultimate Hoe Trophy
 The Ultimate Hoe Trophy is a trophy that you can make if you obtain every hoe in the game. It requires an item called the vanilla hoe which is made of every hoe made by Minecraft. Then you combine the vanilla hoe with all the hoes mentioned above and you will get the Ultimate Hoe Trophy. StickManM (who wrote this line) made it just because his friend kept on getting all the hoes (in the game).
