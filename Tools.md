@@ -2,13 +2,13 @@
 Axon T.e.c.h.n.o.l.o.g.i.e.s. has multiple tools. Below you may find information related to those tools.
 
 # Thunderanium
-WIP
+Thunderanium Tools are better than netherite. They are made using thunderanium ingots.
 
 # Red Thunderanium
 WIP
 
 # Anti Glitch Sword
-WIP
+This sword is made by combining dark essence and a red thunderanium sword. It gives Antiglitchster or Anti Corrupted Glitchster when it hits a player (depending on if the player is a Glitchster or Corrupted Glitchster). This sword is required to craft dark thunderanium and corruptinite swords.
 
 # Dark Thunderanium
 WIP
