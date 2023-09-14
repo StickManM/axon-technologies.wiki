@@ -20,4 +20,4 @@ WIP
 WIP
 
 # Ultimate Hoe Trophy
-WIP
+The Ultimate Hoe Trophy is a trophy that you can make if you obtain every hoe in the game. It requires an item called the vanilla hoe which is made of every hoe made by Minecraft. Then you combine the vanilla hoe with all the hoes mentioned above and you will get the Ultimate Hoe Trophy. StickManM (who wrote this line) made it just because his friend kept on getting all the hoes.
