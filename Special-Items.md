@@ -7,3 +7,6 @@ The name is pretty self-explanatory, the bucket of liquid thunder holds liquid t
 # Compressed Sticks
 There are 14 compressed sticks in total. The 4th compressed stick is required to craft axon alloy and it can be found through archaeology and ancient cities. It spawns in suspicious sand and gravel at the desert temples and trail ruins. The 5th compressed stick can also be found at rare trail ruins. Ancient cities also have the 4th compressed stick. There is also an extremely rare chance for the 14th compressed to spawn in ancient cities.
 
+# Bucket of GX/GlitchX Formula and GlitchX Formula
+When you are submerged in GX Formula you will get GlitchX, but every second you are in the formula you have a 10% chance to die. 
+
