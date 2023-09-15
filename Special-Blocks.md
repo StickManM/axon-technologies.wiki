@@ -6,3 +6,5 @@ The Thundered Sapling is a tree sapling that gives the thundered wood type. Curr
 
 # Reinforced Dreadstone
 This block is made of 8 dreadstone and 1 glowstone dust. It is similar to reinforced deepslate, but reinforced dreadstone is mineable. This block also emits light, so mobs can't spawn on it. Essentially it is a stronger and light-emitting version of dreadstone.
+
+WIP
