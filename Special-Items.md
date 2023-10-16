@@ -10,4 +10,10 @@ There are 14 compressed sticks in total. The 4th compressed stick is required to
 # Bucket of GX/GlitchX Formula and GlitchX Formula
 When you are submerged in GX Formula you will get GlitchX, but every second you are in the formula you have a 10% chance to die. 
 
+# NateyNight's Balls
+NateyNight's Balls can be found in Ancient Cities and are used to craft a Natey's Gift.
+
+# Dimension Cores
+WIP
+
 WIP
