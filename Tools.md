@@ -21,3 +21,6 @@ Axon Alloy Type A tools are made with dark thunderanium tools, corruptinite tool
 
 # Ultimate Hoe Trophy
 The Ultimate Hoe Trophy is a trophy that you can make if you obtain every hoe in the game. It requires an item called the vanilla hoe which is made of every hoe made by Minecraft. Then you combine the vanilla hoe with all the hoes mentioned above and you will get the Ultimate Hoe Trophy. StickManM (who wrote this line) made it just because his friend kept on getting all the hoes (in the game), and it didn't work.
+
+# Razzor and Razzor Skins
+Razzor is a difficult-to-obtain weapon. It does a lot of damage and can instantly kill most if not all things you may encounter. It is made with razzorium and a quattordecuple (14x) compressed stick. Razzor also has some "skins". These "skins" can also you to customize razzor. They are made by adding a certain item to razzor in the crafting table. Some of these "skins" include Nemesis Commando Blade, Tickle Travis Tickler, and Bomb Stick.
