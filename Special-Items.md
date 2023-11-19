@@ -18,3 +18,5 @@ Dimension cores are used to craft razzorium. You can obtain them by finding the 
 
 # Renderium and Denderium
 Renderium and denderium were the main way to get red essence and dark essence. The amount of renderium and denderium ores decreased drastically after being over mined by Axon T.e.c.h.n.o.l.o.g.i.e.s. However, when the essence zombies were created from over exposure to renderium and denderium, Axon T.e.c.h.n.o.l.o.g.i.e.s. had a new method of farming red and dark essence. Unfortunately, killing essence zombies was much easier than mining ores, so renderium and denderium stop being used. (Fun fact, renderium and denderium were named after enderium in The Red Thunderanium Mod.)
+
+WIP
