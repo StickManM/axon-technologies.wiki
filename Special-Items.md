@@ -14,6 +14,6 @@ When you are submerged in GX Formula you will get GlitchX, but every second you 
 NateyNight's Balls can be found in Ancient Cities and are used to craft a Natey's Gift.
 
 # Dimension Cores
-WIP
+Dimension cores are used to craft razzorium. You can obtain them by finding the dimension core ores in each of the 4 main dimensions. The ores are very rare, so finding them may take awhile.
 
 WIP
