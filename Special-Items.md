@@ -17,6 +17,6 @@ NateyNight's Balls can be found in Ancient Cities and are used to craft a Natey'
 Dimension cores are used to craft razzorium. You can obtain them by finding the dimension core ores in each of the 4 main dimensions. The ores are very rare, so finding them may take awhile.
 
 # Renderium and Denderium
-Renderium and denderium were the main way to get red essence and dark essence. The amount of renderium and denderium ores decreased drastically after being over mined by Axon T.e.c.h.n.o.l.o.g.i.e.s. However, when the essence zombies were created from over exposure to renderium and denderium, Axon T.e.c.h.n.o.l.o.g.i.e.s. had a new method of farming red and dark essence. Unfortunately, killing essence zombies was much easier than mining ores, so renderium and denderium stop being used. (Fun fact, renderium and denderium were named after enderium in The Red Thunderanium Mod.)
+Renderium and denderium were the main way to get red essence and dark essence. The amount of renderium and denderium ores decreased drastically after being over mined by Axon T.e.c.h.n.o.l.o.g.i.e.s. (the company not the mod.) However, when the essence zombies were created from over exposure to renderium and denderium, Axon T.e.c.h.n.o.l.o.g.i.e.s. had a new method of farming red and dark essence. Unfortunately, killing essence zombies was much easier than mining ores, so renderium and denderium stop being used. (Fun fact, renderium and denderium were named after enderium in The Red Thunderanium Mod.)
 
 WIP
